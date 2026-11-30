@@ -1,0 +1,395 @@
+{
+  "@@locale": "en",
+  "appTitle": "GitHub Boost",
+  "appTagline": "Accelerated downloads via China mirrors",
+  "tabDownloads": "Downloads",
+  "tabBrowser": "Browse",
+  "tabSettings": "Settings",
+  "mirrorStatus": "Acceleration mirror",
+  "mirrorBest": "Best available",
+  "mirrorProbing": "Probing…",
+  "mirrorRefresh": "Re-probe mirrors",
+  "mirrorNone": "No available mirror",
+  "mirrorCount": "{available}/{total} online",
+  "@mirrorCount": {
+    "placeholders": {
+      "available": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lastProbed": "Probed {time}",
+  "@lastProbed": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "mirrorDirect": "Direct",
+  "urlInputHint": "Paste a GitHub link, e.g. https://github.com/owner/repo/releases/download/v1.0.0/app.apk",
+  "startDownload": "Download",
+  "downloadShort": "Download",
+  "invalidLink": "Not a valid GitHub link",
+  "useMirror": "Use acceleration mirror",
+  "downloadStarted": "Added to download queue",
+  "sectionActive": "In progress",
+  "sectionCompleted": "Completed",
+  "taskSummary": "{count} downloads · pull down to re-probe mirrors",
+  "@taskSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "emptyTitle": "No downloads yet",
+  "emptySubtitle": "Paste a GitHub release asset, raw file or archive link — the app picks the fastest China mirror automatically.",
+  "emptyHint": "You can also share a GitHub link from another app to this one.",
+  "browseNow": "Open in-app browser",
+  "statusQueued": "Queued",
+  "statusProbing": "Probing",
+  "statusDownloading": "Downloading",
+  "statusPaused": "Paused",
+  "statusMerging": "Merging",
+  "statusCompleted": "Completed",
+  "statusFailed": "Failed",
+  "statusCanceled": "Canceled",
+  "actionPause": "Pause",
+  "actionResume": "Resume",
+  "actionCancel": "Cancel",
+  "actionRetry": "Retry",
+  "actionOpen": "Open",
+  "actionShare": "Share",
+  "actionDelete": "Delete",
+  "actionCheckUpdate": "Check update",
+  "actionInstall": "Install",
+  "actionRedownload": "Download again",
+  "speed": "Speed",
+  "eta": "ETA",
+  "size": "Size",
+  "downloaded": "Downloaded",
+  "threads": "Threads",
+  "segments": "Segments",
+  "retryCount": "Retries",
+  "timeoutSeconds": "Timeout",
+  "detailTitle": "Task details",
+  "detailSource": "Source",
+  "detailRepo": "Repository",
+  "detailTag": "Version",
+  "detailMirror": "Mirror",
+  "detailParams": "Parameters used",
+  "detailOriginalUrl": "Original URL",
+  "detailSegments": "Segment progress",
+  "segmentIndex": "Segment {index}",
+  "@segmentIndex": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsTitle": "Settings",
+  "settingsAppearance": "Appearance",
+  "settingsStyle": "UI style",
+  "styleMaterial": "Material Expressive",
+  "styleMiuix": "Miuix",
+  "settingsPalette": "Color palette",
+  "settingsPaletteSystem": "System dynamic color",
+  "settingsThemeMode": "Brightness",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "settingsLanguage": "Language",
+  "langSystem": "System",
+  "langZhHans": "简体中文",
+  "langZhHant": "繁體中文",
+  "langEn": "English",
+  "settingsDownload": "Downloads",
+  "settingsSaveDir": "Save folder",
+  "settingsSegments": "Parallel segments",
+  "settingsSegmentsHint": "Number of segments downloaded at the same time. 1 means single thread.",
+  "settingsRetries": "Download retries",
+  "settingsSpeedLimit": "Speed limit",
+  "settingsConcurrency": "Concurrent tasks",
+  "settingsNetwork": "Network & probing",
+  "settingsProbeConcurrency": "Probe concurrency",
+  "settingsProbeConcurrencyHint": "How many mirrors are probed simultaneously.",
+  "settingsTimeout": "Request timeout",
+  "settingsTimeoutHint": "Seconds, used for probing and download connections.",
+  "secondsValue": "{value}s",
+  "@secondsValue": {
+    "placeholders": {
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsProxy": "Local proxy",
+  "settingsProxyNone": "None",
+  "settingsProxyHttp": "HTTP",
+  "settingsProxyHttps": "HTTPS",
+  "settingsProxySocks5": "SOCKS5",
+  "settingsProxyHost": "Host",
+  "settingsProxyPort": "Port",
+  "settingsProxyUser": "Username (optional)",
+  "settingsProxyPassword": "Password (optional)",
+  "settingsTestConnection": "Test connection",
+  "testing": "Testing…",
+  "testSuccess": "Connected in {ms} ms",
+  "@testSuccess": {
+    "placeholders": {
+      "ms": {
+        "type": "int"
+      }
+    }
+  },
+  "testFailed": "Connection failed: {message}",
+  "@testFailed": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsMirrors": "Acceleration mirrors",
+  "settingsMirrorsHint": "{count} enabled",
+  "@settingsMirrorsHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsAbout": "About",
+  "settingsVersion": "Version",
+  "settingsLogs": "Diagnostic logs",
+  "settingsClearLogs": "Clear logs",
+  "settingsToken": "GitHub token",
+  "tokenHint": "Used for update checks to avoid API rate limits",
+  "unlimited": "Unlimited",
+  "paletteIndigo": "Indigo",
+  "paletteOcean": "Ocean",
+  "paletteMint": "Mint",
+  "paletteSunset": "Sunset",
+  "paletteRose": "Rose",
+  "paletteForest": "Forest",
+  "mirrorsTitle": "Acceleration mirrors",
+  "mirrorAdd": "Add mirror",
+  "mirrorEdit": "Edit mirror",
+  "mirrorName": "Name",
+  "mirrorPrefix": "Acceleration prefix (ends with /)",
+  "mirrorDelete": "Delete mirror",
+  "mirrorDeleteConfirm": "Delete mirror {name}?",
+  "@mirrorDeleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mirrorLatency": "Latency",
+  "mirrorBuiltin": "Built-in",
+  "mirrorUnavailable": "Unavailable",
+  "mirrorEnabled": "Enabled",
+  "save": "Save",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "delete": "Delete",
+  "nameRequired": "Name is required",
+  "prefixInvalid": "Prefix must start with http(s)://",
+  "proxyTitle": "Proxy settings",
+  "proxyHint": "HTTP(S) and SOCKS5 are supported. Downloads and probing use this proxy.",
+  "proxySaved": "Proxy saved",
+  "browserTitle": "Browser",
+  "browserHint": "Enter a GitHub link",
+  "browserMirrorMode": "Mirror",
+  "browserBoostMode": "Boost",
+  "browserOriginalMode": "Original",
+  "browserDownloadBanner": "GitHub resource detected",
+  "browserDownloadNow": "Download via mirror",
+  "browserOpenExternal": "Open in system browser",
+  "browserWebUnsupported": "In-app browser is unavailable on this platform; opening the system browser.",
+  "updateChecking": "Checking…",
+  "updateAvailable": "New version {tag}",
+  "@updateAvailable": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
+  "updateLatest": "Already up to date",
+  "updateFailed": "Update check failed",
+  "updateUnsupported": "This source cannot be updated",
+  "assetMissing": "New release has no asset with the same name",
+  "notifChannelName": "Download notifications",
+  "notifDownloading": "Downloading {name}",
+  "@notifDownloading": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notifCompleted": "Download completed",
+  "notifFailed": "Download failed",
+  "deleteTaskPrompt": "Delete only the download record, or remove the downloaded file as well?",
+  "deleteTaskOnly": "Record only",
+  "deleteTaskOnlyHint": "Keep the downloaded file where it is",
+  "deleteTaskAndFile": "Record and file",
+  "deleteTaskAndFileHint": "Also delete the downloaded file",
+  "fileDeleteFailed": "The file could not be deleted",
+  "installPermissionNeeded": "Allow installing unknown apps, then tap Install again",
+  "installFailed": "Couldn't start the installer",
+  "errorGeneric": "Something went wrong",
+  "copied": "Copied",
+  "logsEmpty": "No logs yet",
+  "taskNotFound": "Task not found",
+  "settingsAppearanceDesc": "Style, palette and brightness",
+  "settingsDownloadDesc": "Threads, retries, speed limit and folder",
+  "settingsNetworkDesc": "Probing, timeout, proxy and mirrors",
+  "settingsAboutDesc": "Version, credits, copyright and logs",
+  "settingsCredits": "Credits",
+  "settingsCreditsBody": "Built with Flutter and Riverpod, together with flutter_miuix, flutter_inappwebview, dynamic_color, intl, url_launcher, share_plus, open_filex, path_provider, shared_preferences, flutter_secure_storage and crypto. Thanks to their maintainers, to Cloudflare, Google and Aliyun for their public DoH services, and to the public GitHub mirror providers who keep open source reachable.",
+  "@externalDownloadTitle": {
+    "description": "Title of the dialog shown when a non-GitHub link cannot use in-app download"
+  },
+  "externalDownloadTitle": "This link needs your browser",
+  "@externalDownloadBody": {
+    "description": "Body of the dialog explaining that in-app downloads only support GitHub domains"
+  },
+  "externalDownloadBody": "In-app downloads only support GitHub domains (github.com, raw.githubusercontent.com, ...). Open it in your browser instead?",
+  "@externalDownloadOpen": {
+    "description": "Button in the dialog that opens the link with the system browser"
+  },
+  "externalDownloadOpen": "Open in browser",
+  "settingsCopyright": "Copyright",
+  "settingsCopyrightBody": "© 2026 GitHub Boost. All rights reserved. This app only accelerates publicly accessible GitHub resources — please follow each repository's license.",
+  "settingsSaveDirDefault": "Downloads/GithubBoostDownloader",
+  "settingsSaveDirHint": "Files are stored in the system Downloads folder by default.",
+  "settingsPickFolder": "Change folder",
+  "settingsFolderPicked": "Download folder saved",
+  "settingsFolderPickFailed": "That folder cannot be used",
+  "settingsResetFolder": "Use system default",
+  "browserSearchTitle": "Search GitHub",
+  "browserSearchHint": "Repositories, code or issues",
+  "browserSearchType": "Search in",
+  "searchTypeCode": "Code",
+  "searchTypeRepositories": "Repositories",
+  "searchTypeIssues": "Issues",
+  "browserSearchButton": "Search",
+  "browserBackToSearch": "Back to search",
+  "downloadOptionsTitle": "Download options",
+  "downloadOptionsFileName": "File name",
+  "downloadOptionsThreads": "Threads",
+  "downloadOptionsSegments": "Segments",
+  "downloadOptionsThreadsHint": "Parallel connections; also the number of segments.",
+  "downloadOptionsSegmentsHint": "How many parts the file is split into.",
+  "downloadOptionsSaveTo": "Save to",
+  "downloadOptionsStart": "Start download",
+  "downloadOptionsChangeFolder": "Change",
+  "downloadOptionsInvalidName": "File name cannot be empty",
+  "downloadOptionsLink": "Download link",
+  "copyLink": "Copy link",
+  "actionUpdate": "Update",
+  "actionArchive": "Archive",
+  "actionUnarchive": "Unarchive",
+  "selectAll": "Select all",
+  "clearSelection": "Clear selection",
+  "selectedCount": "{count} selected",
+  "sectionArchived": "Archived",
+  "batchTasks": "{count} tasks",
+  "archiveDone": "{count} tasks archived",
+  "updateDialogTitle": "New version found",
+  "updateDialogBody": "Current {current}, latest {latest}. Download the latest version now?",
+  "updateDeleteOld": "Delete the old version",
+  "updateDeleteOldHint": "The old file is removed once the new download finishes",
+  "browserTabs": "Tabs",
+  "browserNewTab": "New tab",
+  "browserCloseTab": "Close tab",
+  "browserErrorTitle": "This page can't be reached",
+  "browserErrorHint": "Check your network or try mirror mode.",
+  "browserRetry": "Retry",
+  "browserPullRefreshHint": "Pull down to refresh",
+  "downloadOptionsThreadsEqualsSegments": "Threads equal segments; adjust in Settings → Downloads.",
+  "@selectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@batchTasks": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@archiveDone": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@updateDialogBody": {
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsBrowser": "Browser",
+  "settingsKeepBrowserSession": "Keep browser page after exit",
+  "settingsKeepBrowserSessionDesc": "Restore the last visited page and tabs when the app reopens.",
+  "settingsDnsOptimize": "DNS optimization",
+  "settingsDnsOptimizeDesc": "Pick the fastest reachable GitHub IP for the built-in browser",
+  "settingsDnsEnable": "Smart IP acceleration",
+  "settingsDnsEnableDesc": "Route the built-in browser through a local proxy that uses DoH-selected GitHub IPs.",
+  "settingsDnsProvider": "DNS provider",
+  "settingsDnsProviderCloudflare": "Cloudflare",
+  "settingsDnsProviderGoogle": "Google",
+  "settingsDnsProviderAliyun": "Aliyun DNS",
+  "settingsDnsProviderCustom": "Custom DoH",
+  "settingsDnsCustomUrl": "Custom DoH endpoint",
+  "settingsDnsCustomUrlHint": "For example https://dns.example.com/resolve. The name and type query parameters are appended automatically.",
+  "settingsDnsSaved": "Saved",
+  "settingsDnsResult": "Probe results",
+  "settingsDnsProxyStatus": "Proxy status",
+  "settingsDnsProxyRunning": "Running on 127.0.0.1:{port}",
+  "settingsDnsProxyOff": "Not enabled",
+  "settingsDnsLastProbe": "Last probe",
+  "settingsDnsNever": "Not probed yet",
+  "settingsDnsProbe": "Probe now",
+  "settingsDnsProbing": "Probing...",
+  "settingsDnsDisabledHint": "Enable smart IP acceleration to probe and apply the best IPs in the background.",
+  "settingsDnsUnsupported": "This platform or WebView version does not support local proxy acceleration.",
+  "settingsDnsHosts": "Optimized hosts",
+  "settingsDnsCandidates": "{count} candidates",
+  "settingsDnsNoIp": "No reachable IP",
+  "settingsDnsEnabled": "Enabled",
+  "settingsDnsDisabled": "Disabled",
+
+  "@settingsDnsProxyRunning": {
+    "placeholders": {
+      "port": {
+        "type": "int"
+      }
+    }
+  },
+  "@settingsDnsCandidates": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

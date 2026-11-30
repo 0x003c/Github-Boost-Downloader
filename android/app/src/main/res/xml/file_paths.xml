@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- 安装 APK 前的临时副本 -->
+    <cache-path name="apk" path="apk/" />
+</paths>
