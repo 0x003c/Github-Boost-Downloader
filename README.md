@@ -17,10 +17,7 @@
 
 ### 内置浏览器
 
-- 地址栏与搜索框点击后默认全选，点击页面其他位置自动收起键盘。
 - 自动识别 GitHub 页面与文件链接，识别到下载类链接时浮出下载横幅。
-- 下拉刷新带旋转进度指示；网页滚动时顶部导航自动收起 / 展开。
-- 返回层级：网页后退 → 搜索首页 → 下载页；设置页返回同样回到下载页。
 - 支持接收外部链接与文本分享（Android App Links / `ACTION_SEND`）。
 
 ### 外观与语言
@@ -33,7 +30,6 @@
 
 - 下载目录选择、打开文件、分享文件、脱敏日志查看与清理。
 - 本地代理支持 HTTP / HTTPS / SOCKS5，可填地址、端口、账号密码并测试连通性。
-- 基于 Cloudflare / Google / 阿里云公共 DoH 的域名优选，用于浏览器加速。
 
 ## 技术栈
 
@@ -43,6 +39,7 @@
 | 状态管理 | `flutter_riverpod`（Notifier + select 局部重建） |
 | UI | Material 3 Expressive 自研主题 + `flutter_miuix` + `dynamic_color` |
 | WebView | `flutter_inappwebview`（Android / Windows，Linux 降级为系统浏览器） |
+| 浏览器网络加速 | 通过 Cloudflare / Google / 阿里云公共 DoH 解析域名并优选 IP，在本机建立 HTTP CONNECT 代理，加速内置浏览器访问 GitHub 页面 |
 | 本地化 | `flutter_localizations` + `intl` + gen-l10n（三语 ARB） |
 | 存储 | `shared_preferences`、`flutter_secure_storage`、应用支持目录 JSON 任务库与分段临时文件 |
 | 文件能力 | `path_provider`、`open_filex`、`share_plus`、`url_launcher` |
