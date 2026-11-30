@@ -54,10 +54,12 @@ flowchart TD
   UI --> DL[下载状态层]
   UI --> MS[镜像服务: 并发探测与择优]
   UI --> UC[更新检查]
+  UI --> DNS[浏览器加速: 公共 DoH 优选 IP]
   DL --> ENG[下载引擎: 分段 / 重试 / 超时]
-  ENG --> NET[HTTP 核心: 直连 / CONNECT / SOCKS5]
+  ENG --> NET[HTTP 核心: 直连 / CONNECT / SOCKS5 / 本机加速代理]
   MS --> NET
   UC --> NET
+  DNS --> NET
   ENG --> REPO[任务 JSON + 分段文件]
   ENG --> PLAT[Android 前台服务 / MediaStore]
 ```
