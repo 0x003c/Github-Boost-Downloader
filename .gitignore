@@ -53,3 +53,6 @@ app.*.map.json
 key.properties
 local.properties
 
+# IDE 规划文档（本地保留）
+/.codebuddy/plans/
+
